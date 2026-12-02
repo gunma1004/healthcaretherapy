@@ -1,0 +1,1 @@
+Set-Content -Path ".gitignore" -Value "__pycache__/`n*.pyc`ndist/" -Encoding utf8
